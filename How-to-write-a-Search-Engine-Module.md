@@ -19,9 +19,7 @@ The folder for a search engines can contain the following files:
 		+ This will be achieved by emulating user interaction as closely as possible. For example, making the request to the first page not have the page URL parameter (e.g. `&s=` in **mojeek**)
 + Cleanup the URL retrieved by passing it to `parse.ParseURL`.
 + Different search engines have different formats for the `locale`, `device`, `safeSearch` (and similar) parameters, while the format is standardized in `engines.Options`. Parsing this should be done in module functions like `getLocale`, `getDevice`, `getSafeSearch` (and similar). Refer to **qwant**.
-+ The `SERank` (or the `SEPage` and `SEOnPageRank`) parameter to the `bucket.MakeSEResult` function may be omitted (by passing **-1** as the value).
-	+ Either `SERank` needs to be set, or both `SEPage` and `SEOnPageRank` need to be set. It's best if every value is set.
-	+ If the number of results on a page is consistent, `SERank` may be calculated instead of directly retrieved (e.g. `(page-1)*Info.ResultsPerPage+pageRankCounter[page]+1` in **mojeek**, similarly in **qwant** and **yep**; **etools** actually retrieves the value).
++ If the search engine has a "Load More" functionality (like **yep**), the `page` value for all results should be `1`.
 ## Common problems
 And the modules that solve them.
 ### How to keep track of what page a result is from?
