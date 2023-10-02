@@ -1,3 +1,4 @@
+Higher score is better.  
 The score for a particular result is:
 $$\frac{1}{timesReturned}*\sum_{retrieved}{SE_{mul}*rankScore(retrieved.Rank)+SE_{const}}$$
 $$+$$
