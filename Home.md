@@ -1,4 +1,4 @@
-Welcome to the brzaguza wiki!
+Welcome to the Hearchco wiki!
 
 + [[How to write a Search Engine Module]]
 + [[Shallow Ranking Formula]]
